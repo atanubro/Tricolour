@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="splash_bg">#131B36</color>
+    <color name="flag_saffron">#FF9933</color>
+    <color name="flag_white">#FFFFFF</color>
+    <color name="flag_green">#138808</color>
+    <color name="flag_chakra">#000080</color>
+</resources>

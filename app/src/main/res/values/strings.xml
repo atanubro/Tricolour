@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Tricolour Studio</string>
+    <string name="app_full_title">Tricolour Art &amp; Rangoli Studio</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_generate">Generate</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_designs">My Designs</string>
+    <string name="nav_settings">Settings</string>
+    <string name="offline_ready_badge">Offline Studio Ready</string>
+</resources>

@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">तिरंगा स्टूडियो</string>
+    <string name="app_full_title">तिरंगा कला और रंगोली स्टूडियो</string>
+    <string name="nav_home">होम</string>
+    <string name="nav_generate">बनाएं</string>
+    <string name="nav_studio">स्टूडियो</string>
+    <string name="nav_designs">मेरे डिज़ाइन</string>
+    <string name="nav_settings">सेटिंग्स</string>
+    <string name="offline_ready_badge">ऑफ़लाइन स्टूडियो तैयार</string>
+</resources>

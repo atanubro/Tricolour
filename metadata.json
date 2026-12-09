@@ -1,0 +1,6 @@
+{
+  "name": "Tricolour Studio",
+  "description": "Create, customize, generate, save, and share unique Indian National Tricolour artwork and rangoli designs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
